@@ -3,8 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Locked Links — the daily word puzzle</title>
-<meta name="description" content="Sort 16 words into 4 hidden groups, but 9 of the words are locked. Win mini-games to unlock them, or deduce them blind.">
+<title>Locked Links — Free Daily Word Puzzle Game</title>
+<meta name="description" content="Locked Links is a free daily word puzzle. Sort 16 words into 4 hidden groups, but 9 of the words are locked behind quick mini-games like Wordle, Hangman and Anagram. Sports, trivia and wordplay, with a new puzzle every day.">
+<link rel="canonical" href="https://7s11sudh.github.io/LockedLinks/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://7s11sudh.github.io/LockedLinks/">
+<meta property="og:title" content="Locked Links — Free Daily Word Puzzle Game">
+<meta property="og:description" content="Find 4 hidden groups of 4. 9 words are locked: win a mini-game to reveal them, or solve them blind. New puzzle every day.">
+<meta property="og:site_name" content="Locked Links">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Locked Links — Free Daily Word Puzzle Game">
+<meta name="twitter:description" content="Find 4 hidden groups of 4. 9 words are locked: win a mini-game to reveal them, or solve them blind.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Locked Links","url":"https://7s11sudh.github.io/LockedLinks/","applicationCategory":"GameApplication","genre":"Word puzzle","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Locked Links is a free daily word puzzle. Sort 16 words into 4 hidden groups, but 9 of the words are locked behind quick mini-games like Wordle, Hangman and Anagram. Sports, trivia and wordplay, with a new puzzle every day."}</script>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#0e1014;--surf:#171a21;--tile:#222632;--tile-h:#2a2f3d;--ink:#eef0f4;--muted:#8a91a3;--line:#2c313e;--accent:#c6f432;--accent-d:#a8d61a;--bad:#ff5d6c;--good:#c6f432;
@@ -118,6 +128,11 @@ main{width:100%;max-width:560px;padding:14px 12px 20px;display:flex;flex-directi
 .tabs button{border:none;background:none;color:var(--muted);font-family:inherit;font-size:14px;font-weight:600;letter-spacing:1px;text-transform:uppercase;padding:8px 18px;border-radius:8px;cursor:pointer}
 .tabs button.on{background:var(--accent);color:var(--bg)}
 .mist .sep{opacity:.5}
+.about{width:100%;max-width:560px;padding:8px 16px 4px;color:var(--muted);font-size:14px;line-height:1.6;border-top:1px solid var(--line);margin-top:8px}
+.about h2{color:var(--ink);font-size:17px;letter-spacing:1px;text-transform:uppercase;margin:16px 0 6px}
+.about h3{color:var(--ink);font-size:14px;letter-spacing:.5px;margin:14px 0 4px}
+.about b{color:var(--ink);font-weight:600}
+.about ul{padding-left:18px;margin:4px 0}
 footer{font-size:11px;color:var(--muted);padding:6px 0 14px;letter-spacing:1.5px;text-transform:uppercase}
 </style>
 </head>
@@ -148,7 +163,21 @@ footer{font-size:11px;color:var(--muted);padding:6px 0 14px;letter-spacing:1.5px
   <div class="legend" id="legend"></div>
   <div class="statbar" id="statbar"></div>
 </main>
-<footer>Locked Links · a daily word puzzle</footer>
+<section class="about" id="about">
+  <h2>About Locked Links</h2>
+  <p><b>Locked Links</b> is a free daily word puzzle game. Like a classic word-grouping puzzle, you get 16 words and have to sort them into 4 hidden groups of 4. You can make 4 mistakes.</p>
+  <p><b>The twist:</b> 9 of the 16 words start <b>locked</b>. To reveal a locked word, you play a quick mini-game: <b>Wordle</b>, <b>Hangman</b>, <b>Anagram</b>, a word <b>Ladder</b>, a <b>Clue</b>, an <b>Emoji</b> puzzle or <b>No Vowels</b>. Win it and the word flips over. Lose it and the tile stays locked for good, so you have to work out where it belongs without seeing it.</p>
+  <h3>How to play</h3>
+  <ul>
+    <li>Pick 4 tiles you think belong together and press <b>Submit</b>.</li>
+    <li>Groups go from easiest to trickiest. The hardest group is usually wordplay: hidden words, homophones, anagrams or "___ blank" phrases.</li>
+    <li>Watch out for <b>red herrings</b>: words that seem to fit two groups.</li>
+    <li>Topics mix sport (NBA, NFL, football clubs, F1, cricket, tennis), famous people, brands, places and everyday words.</li>
+  </ul>
+  <h3>Daily and Unlimited</h3>
+  <p>There is a new <b>Daily</b> puzzle every day, the same for every player. Finished dailies move into <b>Unlimited</b>, where you can keep playing as many puzzles as you like. Your progress and stats are saved in your browser. No sign-up needed.</p>
+</section>
+<footer>Locked Links · a free daily word puzzle</footer>
 
 <!-- How to play -->
 <div class="overlay" id="helpOv"><div class="modal">
